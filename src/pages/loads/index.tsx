@@ -41,8 +41,8 @@ const Loads: React.FC = () => {
   const [cities, setCities] = useState<City[]>([]);
   const [paymentMethods, setPaymentMethods] = useState<PaymentMethod[]>([]);
   const [loading, setLoading] = useState(true);
-  const [citiesLoading, setCitiesLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const [_citiesLoading, setCitiesLoading] = useState(true);
+  const [_error, setError] = useState<string | null>(null);
   const [isAddModalOpen, setIsAddModalOpen] = useState(false);
   const [isEditModalOpen, setIsEditModalOpen] = useState(false);
   const [editingLoad, setEditingLoad] = useState<Load | null>(null);

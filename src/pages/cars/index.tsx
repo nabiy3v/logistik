@@ -38,8 +38,8 @@ const Cars: React.FC = () => {
   const [cars, setCars] = useState<Car[]>([]);
   const [cities, setCities] = useState<City[]>([]);
   const [loading, setLoading] = useState(true);
-  const [citiesLoading, setCitiesLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const [_citiesLoading, setCitiesLoading] = useState(true);
+  const [_error, setError] = useState<string | null>(null);
   const [isAddModalOpen, setIsAddModalOpen] = useState(false);
   const [isEditModalOpen, setIsEditModalOpen] = useState(false);
   const [editingCar, setEditingCar] = useState<Car | null>(null);
